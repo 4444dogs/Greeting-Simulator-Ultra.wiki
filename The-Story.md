@@ -1,0 +1,1 @@
+Greeting Simulator ULTRA is a fork of Greeting Simulator by Locked Gaming. Originally released on March 12th of 2022, it is one of the best modded versions of Greeting Simulator.
